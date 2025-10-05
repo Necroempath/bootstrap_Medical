@@ -1,0 +1,41 @@
+:root{
+    --main: #6bc2f1;
+    --gray: #f1f1f1;
+}
+
+header{
+    background: url(img/headerbg.jpg) 60% 50%/cover;
+}
+
+.vh-50 { height: 50vh }
+
+.bg-main{ background-color: var(--main) }
+
+.bg-gray { background-color: var(--gray) }
+
+.text-main{ color: var(--main) }
+
+.text-grey{ color: #413d4b }
+
+#surgeons { background: url(img/f1.jpg) center/cover }
+
+#children { background: url(img/f2.jpg) center/cover }
+
+#surgeons:hover, #children:hover{ opacity: 50% }
+
+#surgeons:hover h3, #children:hover h3{ display: initial!important }
+
+input, textarea{
+    margin-bottom: 1rem;
+    color: #413d4b;
+    padding: .5rem 1rem;
+    resize: none;
+}
+
+footer{
+    background-color: #072035;
+}
+
+footer p{
+    opacity: .7;
+}
